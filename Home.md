@@ -1,6 +1,6 @@
 # Manipula de XML
 
-Buscou-se por meio do xml do site [ondas.xml](http://servicos.cptec.inpe.br/XML/cidade/241/dia/0/ondas.xml)
+Buscou-se por meio do xml do site [http://servicos.cptec.inpe.br/XML/cidade/241/dia/0/ondas.xml]
 As previsão de ondas da cidade do Rio de Janeiro.
 
 `<?php
